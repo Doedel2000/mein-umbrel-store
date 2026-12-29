@@ -1,30 +1,21 @@
 manifestVersion: 1
-id: sparkles-eos
-name: Hello World
-tagline: Replace this tagline with your app's tagline
-icon: https://svgur.com/i/mvA.svg
-category: Development
-version: "1.0.0"
-port: 4000
+id: eos
+category: automation
+name: Akkudoktor EOS
+version: "0.4.2"
+tagline: Energy Optimization System für PV, Speicher, Wärmepumpe & E-Auto
 description: >-
-  Add your app's description here.
-
-
-  You can also add newlines!
-
-developer: Umbrel
-website: https://umbrel.com
-submitter: Umbrel
-submission: https://github.com/getumbrel/umbrel-hello-world-app
-repo: https://github.com/getumbrel/umbrel-hello-world-app
-support: https://github.com/getumbrel/umbrel-hello-world-app/issues
-gallery:
-  - https://i.imgur.com/yyVG0Jb.jpeg
-  - https://i.imgur.com/yyVG0Jb.jpeg
-  - https://i.imgur.com/yyVG0Jb.jpeg
-releaseNotes: >-
-  Add what's new in the latest version of your app here.
+  Das Energy Optimization System (EOS) von Akkudoktor optimiert die
+  Energieverteilung und -nutzung für Batteriespeicher, Wärmepumpen,
+  E-Autos und Haushaltsgeräte mithilfe von Prognosemodellen und
+  dynamischen Strompreisen.
+developer: Akkudoktor-EOS
+website: https://akkudoktor.net
 dependencies: []
+repo: https://github.com
+support: https://akkudoktor.net
+port: 8504
+gallery: []
 path: ""
 defaultUsername: ""
 defaultPassword: ""
